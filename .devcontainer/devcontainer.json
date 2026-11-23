@@ -1,0 +1,24 @@
+{
+  "name": "AI4Sci – демонстрации разделов 1–2",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" }
+  },
+  "hostRequirements": { "cpus": 4 },
+  "postCreateCommand": "bash .devcontainer/postCreate.sh",
+  "remoteEnv": {
+    "STAND": "${containerWorkspaceFolder}/stand",
+    "LLM_LOG": "journal/llm_calls.jsonl"
+  },
+  "secrets": {
+    "DEEPSEEK_API_KEY": {
+      "description": "Ключ DeepSeek API для демонстраций (с лимитом расходов). Не публиковать и не записывать в файлы."
+    },
+    "REFCHECK_MAILTO": {
+      "description": "Адрес электронной почты для вежливого доступа к Crossref и OpenAlex (необязательно)."
+    }
+  },
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}

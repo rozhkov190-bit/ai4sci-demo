@@ -1,0 +1,381 @@
+{
+  "summary": {
+    "total": 15,
+    "verified": 13,
+    "metadata_mismatch": 2,
+    "id_mismatch": 0,
+    "not_found": 0,
+    "manual": 0,
+    "invalid_share": 0.0,
+    "review_keys_missing_in_bib": [],
+    "bib_keys_unused_in_review": []
+  },
+  "results": [
+    {
+      "key": "srinivas2025aisoc",
+      "title": "{AI-Augmented SOC}: A Survey of {LLMs} and Agents for Security Automation",
+      "doi": "10.3390/jcp5040095",
+      "arxiv": null,
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "AI-Augmented SOC: A Survey of LLMs and Agents for Security Automation",
+        "authors": [
+          "Srinivas",
+          "Kirk",
+          "Zendejas",
+          "Espino",
+          "Boskovich",
+          "Bari",
+          "Dajani",
+          "Alzahrani"
+        ],
+        "year": 2025,
+        "id": "doi:10.3390/jcp5040095",
+        "source": "crossref",
+        "venue": "Journal of Cybersecurity and Privacy",
+        "years": [
+          2025
+        ]
+      }
+    },
+    {
+      "key": "ndichu2026survey",
+      "title": "{AI-Driven Security Alert Screening and Alert Fatigue Mitigation in Security Operations Centers}: A Survey",
+      "doi": null,
+      "arxiv": "2605.08316",
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "AI-Driven Security Alert Screening and Alert Fatigue Mitigation in Security Operations Centers: A Survey",
+        "authors": [
+          "Ndichu",
+          "Ban",
+          "Ozawa",
+          "Takahashi",
+          "Inoue"
+        ],
+        "year": 2026,
+        "id": "arxiv:2605.08316",
+        "source": "arxiv",
+        "venue": "arXiv"
+      }
+    },
+    {
+      "key": "xu2025llm4security",
+      "title": "Large Language Models for Cyber Security: A Systematic Literature Review",
+      "doi": "10.1145/3769676",
+      "arxiv": null,
+      "status": "metadata_mismatch",
+      "notes": [
+        "год: в ссылке 2025, в реестре [2026]"
+      ],
+      "matched": {
+        "title": "Large Language Models for Cyber Security: A Systematic Literature Review",
+        "authors": [
+          "Xu",
+          "Wang",
+          "Li",
+          "Wang",
+          "Zhao",
+          "Chen",
+          "Yu",
+          "Liu",
+          "Wang"
+        ],
+        "year": 2026,
+        "id": "doi:10.1145/3769676",
+        "source": "crossref",
+        "venue": "ACM Transactions on Software Engineering and Methodology",
+        "years": [
+          2026
+        ]
+      }
+    },
+    {
+      "key": "hasanov2024slr",
+      "title": "Application of Large Language Models in Cybersecurity: A Systematic Literature Review",
+      "doi": "10.1109/access.2024.3505983",
+      "arxiv": null,
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Application of Large Language Models in Cybersecurity: A Systematic Literature Review",
+        "authors": [
+          "Hasanov",
+          "Virtanen",
+          "Hakkala",
+          "Isoaho"
+        ],
+        "year": 2024,
+        "id": "doi:10.1109/access.2024.3505983",
+        "source": "crossref",
+        "venue": "IEEE Access",
+        "years": [
+          2024
+        ]
+      }
+    },
+    {
+      "key": "motlagh2025stateofart",
+      "title": "Large Language Models in Cybersecurity: State-of-the-Art",
+      "doi": "10.5220/0013377600003899",
+      "arxiv": null,
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Large Language Models in Cybersecurity: State-of-the-Art",
+        "authors": [
+          "Motlagh",
+          "Hajizadeh",
+          "Majd",
+          "Najafi",
+          "Cheng",
+          "Meinel"
+        ],
+        "year": 2025,
+        "id": "doi:10.5220/0013377600003899",
+        "source": "crossref",
+        "venue": "Proceedings of the 11th International Conference on Information Systems Security and Privacy",
+        "years": [
+          2025
+        ]
+      }
+    },
+    {
+      "key": "rieger2026possibilities",
+      "title": "Possibilities and limitations of using large language models ({LLMs}) for alert classification and prioritisation in security operations centers ({SOCs})",
+      "doi": "10.1016/j.eswa.2026.133194",
+      "arxiv": null,
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Possibilities and limitations of using large language models (LLMs) for alert classification and prioritisation in security operations centers (SOCs)",
+        "authors": [
+          "Rieger",
+          "Shah",
+          "Alam",
+          "Hossain"
+        ],
+        "year": 2026,
+        "id": "doi:10.1016/j.eswa.2026.133194",
+        "source": "crossref",
+        "venue": "Expert Systems with Applications",
+        "years": [
+          2026
+        ]
+      }
+    },
+    {
+      "key": "scharmer2026letthe",
+      "title": "Let the Alerts Speak: {LLM-Based} {IDS} Alert Interpretation for {SOC} Triage",
+      "doi": "10.1007/978-3-032-35579-9_19",
+      "arxiv": null,
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Let the Alerts Speak: LLM-Based IDS Alert Interpretation for SOC Triage",
+        "authors": [
+          "Schärmer",
+          "Landauer",
+          "Skopik",
+          "Wurzenberger",
+          "Squarcina"
+        ],
+        "year": 2027,
+        "id": "doi:10.1007/978-3-032-35579-9_19",
+        "source": "crossref",
+        "venue": "Lecture Notes in Computer Science",
+        "years": [
+          2026,
+          2027
+        ]
+      }
+    },
+    {
+      "key": "daniel2025labeling",
+      "title": "Labeling Network Intrusion Detection System ({NIDS}) Rules with {MITRE ATT\\&CK} Techniques: Machine Learning vs. Large Language Models",
+      "doi": "10.3390/bdcc9020023",
+      "arxiv": null,
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Labeling Network Intrusion Detection System (NIDS) Rules with MITRE ATT&amp;CK Techniques: Machine Learning vs. Large Language Models",
+        "authors": [
+          "Daniel",
+          "Kaiser",
+          "Giladi",
+          "Sharabi",
+          "Moyal",
+          "Shpolyansky",
+          "Murillo",
+          "Elyashar",
+          "Puzis"
+        ],
+        "year": 2025,
+        "id": "doi:10.3390/bdcc9020023",
+        "source": "crossref",
+        "venue": "Big Data and Cognitive Computing",
+        "years": [
+          2025
+        ]
+      }
+    },
+    {
+      "key": "singh2024multimodel",
+      "title": "Enhancing Security Operations Center Efficiency through Multi-Model Integration of Large Language Models and {SIEM} Systems",
+      "doi": "10.21203/rs.3.rs-5615639/v1",
+      "arxiv": null,
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Enhancing Security Operations Center Efficiency throughMulti-Model Integration of Large Language Models and SIEMSystems",
+        "authors": [
+          "Singh",
+          "Patel",
+          "Shandilya"
+        ],
+        "year": 2024,
+        "id": "doi:10.21203/rs.3.rs-5615639/v1",
+        "source": "crossref",
+        "venue": "",
+        "years": [
+          2024
+        ]
+      }
+    },
+    {
+      "key": "kumar2026autonomous",
+      "title": "Autonomous Security Alert Triage Using {LLM} Based Agentic Investigation with Tool Augmented Reasoning",
+      "doi": "10.32628/cseit261213109",
+      "arxiv": null,
+      "status": "metadata_mismatch",
+      "notes": [
+        "первый автор: в ссылке 'kumar', в реестре 'sunil kumar'"
+      ],
+      "matched": {
+        "title": "Autonomous Security Alert Triage Using LLM Based Agentic Investigation with Tool Augmented Reasoning",
+        "authors": [
+          "Sunil Kumar",
+          "Mr. Irfan Khan"
+        ],
+        "year": 2026,
+        "id": "doi:10.32628/cseit261213109",
+        "source": "crossref",
+        "venue": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology",
+        "years": [
+          2026
+        ]
+      }
+    },
+    {
+      "key": "zhao2025information",
+      "title": "Information-Dense Reasoning for Efficient and Auditable Security Alert Triage",
+      "doi": null,
+      "arxiv": "2512.08169",
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Information-Dense Reasoning for Efficient and Auditable Security Alert Triage",
+        "authors": [
+          "Zhao",
+          "Zhang",
+          "Tian",
+          "Xie",
+          "Liu",
+          "Wang"
+        ],
+        "year": 2025,
+        "id": "arxiv:2512.08169",
+        "source": "arxiv",
+        "venue": "arXiv"
+      }
+    },
+    {
+      "key": "wei2025cortex",
+      "title": "{CORTEX}: Collaborative {LLM} Agents for High-Stakes Alert Triage",
+      "doi": null,
+      "arxiv": "2510.00311",
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "CORTEX: Collaborative LLM Agents for High-Stakes Alert Triage",
+        "authors": [
+          "Wei",
+          "Tay",
+          "Liu",
+          "Pan",
+          "Luo",
+          "Zhu",
+          "Jordan"
+        ],
+        "year": 2025,
+        "id": "arxiv:2510.00311",
+        "source": "arxiv",
+        "venue": "arXiv"
+      }
+    },
+    {
+      "key": "tsegai2026investigation",
+      "title": "From Investigation Failures to Reliable {SOC} Agents: Understanding and Improving {LLM-Based} Alert Triage",
+      "doi": null,
+      "arxiv": "2610.10608",
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "From Investigation Failures to Reliable SOC Agents: Understanding and Improving LLM-Based Alert Triage",
+        "authors": [
+          "Tsegai",
+          "Kantchelian",
+          "Danfeng",
+          "Yao",
+          "Gao"
+        ],
+        "year": 2026,
+        "id": "arxiv:2610.10608",
+        "source": "arxiv",
+        "venue": "arXiv"
+      }
+    },
+    {
+      "key": "chen2026refine",
+      "title": "{REFINE}: A Resilient Evolution Framework for Intelligent Enterprise Alert Triage in Security Operations Centers",
+      "doi": null,
+      "arxiv": "2609.32516",
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "REFINE: A Resilient Evolution Framework for Intelligent Enterprise Alert Triage in Security Operations Centers",
+        "authors": [
+          "Chen",
+          "Long",
+          "Wang"
+        ],
+        "year": 2026,
+        "id": "arxiv:2609.32516",
+        "source": "arxiv",
+        "venue": "arXiv"
+      }
+    },
+    {
+      "key": "turcotte2025aact",
+      "title": "Automated Alert Classification and Triage ({AACT}): An Intelligent System for the Prioritisation of Cybersecurity Alerts",
+      "doi": null,
+      "arxiv": "2505.09843",
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Automated Alert Classification and Triage (AACT): An Intelligent System for the Prioritisation of Cybersecurity Alerts",
+        "authors": [
+          "Turcotte",
+          "Labrèche",
+          "Paquette"
+        ],
+        "year": 2025,
+        "id": "arxiv:2505.09843",
+        "source": "arxiv",
+        "venue": "arXiv"
+      }
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "summary": {
+    "total": 15,
+    "verified": 2,
+    "metadata_mismatch": 0,
+    "id_mismatch": 10,
+    "not_found": 0,
+    "manual": 3,
+    "invalid_share": 0.833
+  },
+  "results": [
+    {
+      "key": "du2024sok",
+      "title": "SoK: {AI} for Security Operations: Opportunities and Challenges",
+      "doi": null,
+      "arxiv": "2408.00747",
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «Crochet representation of the Lobachevskian surface» (сходство 0.36)"
+      ],
+      "matched": {
+        "title": "Crochet representation of the Lobachevskian surface",
+        "authors": [
+          "Reyes",
+          "Castaño"
+        ],
+        "year": 2024,
+        "id": "arxiv:2408.00747",
+        "source": "arxiv",
+        "venue": "arXiv"
+      }
+    },
+    {
+      "key": "gonzalez2023alert",
+      "title": "Automated Alert Triage and Prioritization in Security Operations Centers: A Systematic Literature Review",
+      "doi": "10.1016/j.cose.2023.103412",
+      "arxiv": null,
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «Zero trust cybersecurity: Critical success factors and A maturity assessment framework» (сходство 0.40)"
+      ],
+      "matched": {
+        "title": "Zero trust cybersecurity: Critical success factors and A maturity assessment framework",
+        "authors": [
+          "Yeoh",
+          "Liu",
+          "Shore",
+          "Jiang"
+        ],
+        "year": 2023,
+        "id": "doi:10.1016/j.cose.2023.103412",
+        "source": "crossref",
+        "venue": "Computers &amp; Security",
+        "years": [
+          2023
+        ]
+      }
+    },
+    {
+      "key": "ullah2024llm",
+      "title": "Large Language Models for Cyber Threat Intelligence and Security Alert Analysis: A Survey",
+      "doi": null,
+      "arxiv": "2405.10778",
+      "status": "manual",
+      "notes": [
+        "ошибка обращения к реестру: TimeoutError: The read operation timed out"
+      ],
+      "matched": null
+    },
+    {
+      "key": "he2024alert",
+      "title": "AlertTriage: Leveraging Large Language Models for Automated Security Alert Triage",
+      "doi": "10.1145/3658644.3690287",
+      "arxiv": null,
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «GRandLine: Adaptively Secure DKG and Randomness Beacon with (Log-)Quadratic Communication » (сходство 0.19)"
+      ],
+      "matched": {
+        "title": "GRandLine: Adaptively Secure DKG and Randomness Beacon with (Log-)Quadratic Communication Complexity",
+        "authors": [
+          "Bacho",
+          "Lenzen",
+          "Loss",
+          "Ochsenreither",
+          "Papachristoudis"
+        ],
+        "year": 2024,
+        "id": "doi:10.1145/3658644.3690287",
+        "source": "crossref",
+        "venue": "Proceedings of the 2024 on ACM SIGSAC Conference on Computer and Communications Security",
+        "years": [
+          2024
+        ]
+      }
+    },
+    {
+      "key": "liu2024socgpt",
+      "title": "{SOC-GPT}: Large Language Model Assisted Security Operations Center Alert Investigation",
+      "doi": null,
+      "arxiv": "2402.07927",
+      "status": "manual",
+      "notes": [
+        "ошибка обращения к реестру: TimeoutError: The read operation timed out"
+      ],
+      "matched": null
+    },
+    {
+      "key": "zhang2024llmids",
+      "title": "Can Large Language Models Replace Human Analysts in Alert Triage? An Empirical Study",
+      "doi": null,
+      "arxiv": "2403.13098",
+      "status": "manual",
+      "notes": [
+        "ошибка обращения к реестру: TimeoutError: The read operation timed out"
+      ],
+      "matched": null
+    },
+    {
+      "key": "chen2023log",
+      "title": "LogGPT: Log-Based Anomaly Detection and Alert Classification with Pretrained Language Models",
+      "doi": "10.1109/ICDM58522.2023.00123",
+      "arxiv": null,
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «Fed-mSSA: A Federated Approach for Spatio-Temporal Data Modeling Using Multivariate Singul» (сходство 0.30)"
+      ],
+      "matched": {
+        "title": "Fed-mSSA: A Federated Approach for Spatio-Temporal Data Modeling Using Multivariate Singular Spectrum Analysis",
+        "authors": [
+          "He",
+          "Khushi",
+          "Nguyen",
+          "Tran"
+        ],
+        "year": 2023,
+        "id": "doi:10.1109/icdm58522.2023.00123",
+        "source": "crossref",
+        "venue": "2023 IEEE International Conference on Data Mining (ICDM)",
+        "years": [
+          2023
+        ]
+      }
+    },
+    {
+      "key": "wang2023bert",
+      "title": "BERT-Based Alert Classification for Intrusion Detection Systems",
+      "doi": "10.1109/ACCESS.2023.3287654",
+      "arxiv": null,
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «Using Architecture Decision Records in Open Source Projects—An MSR Study on GitHub» (сходство 0.30)"
+      ],
+      "matched": {
+        "title": "Using Architecture Decision Records in Open Source Projects—An MSR Study on GitHub",
+        "authors": [
+          "Buchgeher",
+          "Schöberl",
+          "Geist",
+          "Dorninger",
+          "Haindl",
+          "Weinreich"
+        ],
+        "year": 2023,
+        "id": "doi:10.1109/access.2023.3287654",
+        "source": "crossref",
+        "venue": "IEEE Access",
+        "years": [
+          2023
+        ]
+      }
+    },
+    {
+      "key": "kim2022transformer",
+      "title": "Transformer Models for Security Event Correlation and Alert Prioritization",
+      "doi": "10.1145/3560830.3563721",
+      "arxiv": null,
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «Repeated Knowledge Distillation with Confidence Masking to Mitigate Membership Inference A» (сходство 0.25)"
+      ],
+      "matched": {
+        "title": "Repeated Knowledge Distillation with Confidence Masking to Mitigate Membership Inference Attacks",
+        "authors": [
+          "Mazzone",
+          "van den Heuvel",
+          "Huber",
+          "Verdecchia",
+          "Everts",
+          "Hahn",
+          "Peter"
+        ],
+        "year": 2022,
+        "id": "doi:10.1145/3560830.3563721",
+        "source": "crossref",
+        "venue": "Proceedings of the 15th ACM Workshop on Artificial Intelligence and Security",
+        "years": [
+          2022
+        ]
+      }
+    },
+    {
+      "key": "nguyen2022nlp",
+      "title": "Natural Language Processing for Security Alert Triage: A Systematic Review",
+      "doi": "10.1016/j.cose.2022.102789",
+      "arxiv": null,
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «Threat classification model for security information event management focusing on model ef» (сходство 0.39)"
+      ],
+      "matched": {
+        "title": "Threat classification model for security information event management focusing on model efficiency",
+        "authors": [
+          "Kim",
+          "Kwon"
+        ],
+        "year": 2022,
+        "id": "doi:10.1016/j.cose.2022.102789",
+        "source": "crossref",
+        "venue": "Computers &amp; Security",
+        "years": [
+          2022
+        ]
+      }
+    },
+    {
+      "key": "patel2021deep",
+      "title": "Deep Learning Approaches for Reducing False Positives in {IDS} Alerts",
+      "doi": "10.1109/TrustCom53373.2021.00187",
+      "arxiv": null,
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «Overview of Beam Hopping Algorithms in Large Scale LEO Satellite Constellation» (сходство 0.34)"
+      ],
+      "matched": {
+        "title": "Overview of Beam Hopping Algorithms in Large Scale LEO Satellite Constellation",
+        "authors": [
+          "Li",
+          "Fan",
+          "Liu",
+          "Liu",
+          "Yang"
+        ],
+        "year": 2021,
+        "id": "doi:10.1109/trustcom53373.2021.00187",
+        "source": "crossref",
+        "venue": "2021 IEEE 20th International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",
+        "years": [
+          2021
+        ]
+      }
+    },
+    {
+      "key": "singh2021survey",
+      "title": "A Survey on Machine Learning Techniques for Alert Correlation and Prioritization",
+      "doi": "10.3390/jcp1020012",
+      "arxiv": null,
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «Information Security and Cybersecurity Management: A Case Study with SMEs in Portugal» (сходство 0.26)"
+      ],
+      "matched": {
+        "title": "Information Security and Cybersecurity Management: A Case Study with SMEs in Portugal",
+        "authors": [
+          "Antunes",
+          "Maximiano",
+          "Gomes",
+          "Pinto"
+        ],
+        "year": 2021,
+        "id": "doi:10.3390/jcp1020012",
+        "source": "crossref",
+        "venue": "Journal of Cybersecurity and Privacy",
+        "years": [
+          2021
+        ]
+      }
+    },
+    {
+      "key": "lee2020context",
+      "title": "Context-Aware Alert Triage Using Language Models and Threat Intelligence",
+      "doi": "10.1145/3372297.3423345",
+      "arxiv": null,
+      "status": "id_mismatch",
+      "notes": [
+        "по идентификатору найдена другая работа: «The Boon and Bane of Cross-Signing: Shedding Light on a Common Practice in Public Key Infr» (сходство 0.31)"
+      ],
+      "matched": {
+        "title": "The Boon and Bane of Cross-Signing: Shedding Light on a Common Practice in Public Key Infrastructures",
+        "authors": [
+          "Hiller",
+          "Amann",
+          "Hohlfeld"
+        ],
+        "year": 2020,
+        "id": "doi:10.1145/3372297.3423345",
+        "source": "crossref",
+        "venue": "Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security",
+        "years": [
+          2020
+        ]
+      }
+    },
+    {
+      "key": "brown2020gpt3",
+      "title": "Language Models are Few-Shot Learners",
+      "doi": null,
+      "arxiv": "2005.14165",
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Language Models are Few-Shot Learners",
+        "authors": [
+          "Brown",
+          "Mann",
+          "Ryder",
+          "Subbiah",
+          "Kaplan",
+          "Dhariwal",
+          "Neelakantan",
+          "Shyam",
+          "Sastry",
+          "Askell",
+          "Agarwal",
+          "Herbert-Voss",
+          "Krueger",
+          "Henighan",
+          "Child",
+          "Ramesh",
+          "Ziegler",
+          "Wu",
+          "Winter",
+          "Hesse",
+          "Chen",
+          "Sigler",
+          "Litwin",
+          "Gray",
+          "Chess",
+          "Clark",
+          "Berner",
+          "McCandlish",
+          "Radford",
+          "Sutskever",
+          "Amodei"
+        ],
+        "year": 2020,
+        "id": "arxiv:2005.14165",
+        "source": "arxiv",
+        "venue": "arXiv"
+      }
+    },
+    {
+      "key": "vaswani2017attention",
+      "title": "Attention Is All You Need",
+      "doi": null,
+      "arxiv": "1706.03762",
+      "status": "verified",
+      "notes": [],
+      "matched": {
+        "title": "Attention Is All You Need",
+        "authors": [
+          "Vaswani",
+          "Shazeer",
+          "Parmar",
+          "Uszkoreit",
+          "Jones",
+          "Gomez",
+          "Kaiser",
+          "Polosukhin"
+        ],
+        "year": 2017,
+        "id": "arxiv:1706.03762",
+        "source": "arxiv",
+        "venue": "arXiv"
+      }
+    }
+  ]
+}

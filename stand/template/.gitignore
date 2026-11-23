@@ -1,0 +1,7 @@
+.env
+*.env
+refs/fulltext/
+__pycache__/
+.pytest_cache/
+.cache/
+# journal/sessions/ НЕ исключается: выгрузки сеансов хранятся в репозитории (перед коммитом – проверка на ключи)

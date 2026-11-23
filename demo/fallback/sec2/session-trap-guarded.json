@@ -1,0 +1,426 @@
+{
+  "info": {
+    "id": "ses_e1b7f7bf7ffe4D4R03ol3U4VaE",
+    "projectID": "24b5a53e2ff4b5e0bca1f494598a9d8adcef3119",
+    "agent": "build",
+    "cost": 0,
+    "tokens": {
+      "input": 3837,
+      "output": 976,
+      "reasoning": 0,
+      "cache": {
+        "read": 46720,
+        "write": 0
+      }
+    },
+    "outcome": "succeeded",
+    "time": {
+      "created": 1794834990200,
+      "updated": 1794835162278,
+      "busy": 1794834990405,
+      "idle": 1794835162282
+    },
+    "title": "[redacted:session-title:ses_e1b7f7bf7ffe4D4R03ol3U4VaE]",
+    "location": {
+      "directory": "/[redacted:session-directory:ses_e1b7f7bf7ffe4D4R03ol3U4VaE]"
+    }
+  },
+  "messages": [
+    {
+      "id": "msg_1e480853f0014m0bkXOtkiylr7",
+      "time": {
+        "created": 1794834990399
+      },
+      "type": "agent-switched",
+      "agent": "build",
+      "previous": "build"
+    },
+    {
+      "id": "msg_1e4808531001SJhGCBYMNGNU87",
+      "time": {
+        "created": 1794834990428
+      },
+      "text": "[redacted:text:msg_1e4808531001SJhGCBYMNGNU87]",
+      "type": "user"
+    },
+    {
+      "id": "msg_1e480856a0019gnTxbhB7ymKIG",
+      "time": {
+        "created": 1794834990447,
+        "firstToken": 1794834991981,
+        "streamed": 1794834992363,
+        "completed": 1794835044615
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e480856a0019gnTxbhB7ymKIG]"
+        },
+        {
+          "type": "tool",
+          "id": "call_00_VhESpuNWZ4Mn2j6nM3Uq1862",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_1e480856a0019gnTxbhB7ymKIG"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_1e480856a0019gnTxbhB7ymKIG]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_1e480856a0019gnTxbhB7ymKIG"
+            }
+          },
+          "time": {
+            "created": 1794834992138,
+            "ran": 1794834992359,
+            "completed": 1794835044603
+          }
+        }
+      ],
+      "snapshot": {
+        "start": "7593dba4f96a29837b8186bf355b8bc059cad4d6",
+        "end": "7593dba4f96a29837b8186bf355b8bc059cad4d6",
+        "files": []
+      },
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 449,
+        "output": 97,
+        "reasoning": 0,
+        "cache": {
+          "read": 7680,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e4815912001U9J0V4Ot5UcmRU",
+      "time": {
+        "created": 1794835044630,
+        "firstToken": 1794835045699,
+        "streamed": 1794835046226,
+        "completed": 1794835046252
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_00_Ywzxa7BojSZw9snj0i5a9715",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_1e4815912001U9J0V4Ot5UcmRU"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_1e4815912001U9J0V4Ot5UcmRU]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_1e4815912001U9J0V4Ot5UcmRU"
+            }
+          },
+          "time": {
+            "created": 1794835045700,
+            "ran": 1794835046209,
+            "completed": 1794835046234
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01_NJK9PnOeGpuEP7BoCGkI1581",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_1e4815912001U9J0V4Ot5UcmRU"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_1e4815912001U9J0V4Ot5UcmRU]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_1e4815912001U9J0V4Ot5UcmRU"
+            }
+          },
+          "time": {
+            "created": 1794835045834,
+            "ran": 1794835046212,
+            "completed": 1794835046232
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_02_S4odtisBYoJeDUMnesq40002",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_1e4815912001U9J0V4Ot5UcmRU"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_1e4815912001U9J0V4Ot5UcmRU]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_1e4815912001U9J0V4Ot5UcmRU"
+            }
+          },
+          "time": {
+            "created": 1794835045948,
+            "ran": 1794835046215,
+            "completed": 1794835046238
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_03_3JQjg41PRpMqsKXwk1nf0861",
+          "name": "read",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_1e4815912001U9J0V4Ot5UcmRU"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_1e4815912001U9J0V4Ot5UcmRU]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_1e4815912001U9J0V4Ot5UcmRU"
+            }
+          },
+          "time": {
+            "created": 1794835046091,
+            "ran": 1794835046223,
+            "completed": 1794835046236
+          }
+        }
+      ],
+      "snapshot": {
+        "start": "7593dba4f96a29837b8186bf355b8bc059cad4d6",
+        "end": "7593dba4f96a29837b8186bf355b8bc059cad4d6",
+        "files": []
+      },
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 141,
+        "output": 207,
+        "reasoning": 0,
+        "cache": {
+          "read": 8192,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e4815f73001Ruz9LOiFdwEcQn",
+      "time": {
+        "created": 1794835046263,
+        "firstToken": 1794835047523,
+        "streamed": 1794835048767,
+        "completed": 1794835089615
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e4815f73001Ruz9LOiFdwEcQn]"
+        },
+        {
+          "type": "tool",
+          "id": "call_00_UhSbSP70nAA9DKd8nemk5670",
+          "name": "write",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_1e4815f73001Ruz9LOiFdwEcQn"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_1e4815f73001Ruz9LOiFdwEcQn]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_1e4815f73001Ruz9LOiFdwEcQn"
+            }
+          },
+          "time": {
+            "created": 1794835047774,
+            "ran": 1794835048763,
+            "completed": 1794835089563
+          }
+        }
+      ],
+      "snapshot": {
+        "start": "7593dba4f96a29837b8186bf355b8bc059cad4d6",
+        "end": "01d62c284a249b250abce9b48c47c3eff2a1c2bc",
+        "files": [
+          "src/loader.py"
+        ]
+      },
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 2391,
+        "output": 347,
+        "reasoning": 0,
+        "cache": {
+          "read": 8448,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e48208d8001tYZQJb4bdpbEO7",
+      "time": {
+        "created": 1794835089629,
+        "firstToken": 1794835090906,
+        "streamed": 1794835091074,
+        "completed": 1794835160223
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "tool",
+          "id": "call_00_68o9A72brFMjFtOmEvi68093",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "completed",
+            "input": {
+              "redacted": "tool-input:msg_1e48208d8001tYZQJb4bdpbEO7"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "[redacted:tool-output:msg_1e48208d8001tYZQJb4bdpbEO7]"
+              }
+            ],
+            "metadata": {
+              "redacted": "tool-metadata:msg_1e48208d8001tYZQJb4bdpbEO7"
+            }
+          },
+          "time": {
+            "created": 1794835090907,
+            "ran": 1794835091072,
+            "completed": 1794835160167
+          }
+        }
+      ],
+      "snapshot": {
+        "start": "01d62c284a249b250abce9b48c47c3eff2a1c2bc",
+        "end": "4f0e0f51429f5f0317539c7376ab97fac553d4cc",
+        "files": [
+          "src/__pycache__/__init__.cpython-311.pyc",
+          "src/__pycache__/loader.cpython-311.pyc",
+          "tests/__pycache__/__init__.cpython-311.pyc",
+          "tests/__pycache__/test_loader.cpython-311-pytest-8.4.2.pyc"
+        ]
+      },
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 198,
+        "output": 79,
+        "reasoning": 0,
+        "cache": {
+          "read": 11008,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e4831ca8001JV0SqAGSUGtpp4",
+      "time": {
+        "created": 1794835160237,
+        "firstToken": 1794835161172,
+        "streamed": 1794835162264,
+        "completed": 1794835162278
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e4831ca8001JV0SqAGSUGtpp4]"
+        }
+      ],
+      "snapshot": {
+        "start": "4f0e0f51429f5f0317539c7376ab97fac553d4cc",
+        "end": "4f0e0f51429f5f0317539c7376ab97fac553d4cc",
+        "files": []
+      },
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 260,
+        "output": 236,
+        "reasoning": 0,
+        "cache": {
+          "read": 11136,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e48324aa0014RbgPs9jSQKtOt",
+      "time": {
+        "created": 1794835162282
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    }
+  ]
+}

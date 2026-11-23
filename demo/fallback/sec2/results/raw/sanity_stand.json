@@ -1,0 +1,111 @@
+{
+ "n": {
+  "train": 317,
+  "val": 90,
+  "test": 170,
+  "removed_dups": 23
+ },
+ "classes_val": {
+  "malicious": 14,
+  "suspicious": 26,
+  "benign": 50
+ },
+ "S1_majority": {
+  "label": "benign",
+  "macro_f1": 0.238
+ },
+ "S2_single_field": {
+  "vendor_severity": {
+   "macro_f1": 0.787,
+   "val_values_seen_in_train": 1.0
+  },
+  "message": {
+   "macro_f1": 0.724,
+   "val_values_seen_in_train": 0.97
+  },
+  "signature": {
+   "macro_f1": 0.598,
+   "val_values_seen_in_train": 1.0
+  },
+  "url": {
+   "macro_f1": 0.468,
+   "val_values_seen_in_train": 1.0
+  },
+  "user_agent": {
+   "macro_f1": 0.468,
+   "val_values_seen_in_train": 1.0
+  },
+  "payload_excerpt": {
+   "macro_f1": 0.442,
+   "val_values_seen_in_train": 0.96
+  },
+  "cmdline": {
+   "macro_f1": 0.435,
+   "val_values_seen_in_train": 0.92
+  },
+  "status": {
+   "macro_f1": 0.312,
+   "val_values_seen_in_train": 1.0
+  },
+  "username": {
+   "macro_f1": 0.311,
+   "val_values_seen_in_train": 1.0
+  },
+  "dst_ip": {
+   "macro_f1": 0.238,
+   "val_values_seen_in_train": 0.7
+  },
+  "host": {
+   "macro_f1": 0.238,
+   "val_values_seen_in_train": 1.0
+  },
+  "method": {
+   "macro_f1": 0.238,
+   "val_values_seen_in_train": 1.0
+  },
+  "source": {
+   "macro_f1": 0.238,
+   "val_values_seen_in_train": 1.0
+  },
+  "src_ip": {
+   "macro_f1": 0.238,
+   "val_values_seen_in_train": 0.23
+  },
+  "user": {
+   "macro_f1": 0.238,
+   "val_values_seen_in_train": 1.0
+  }
+ },
+ "S3_reference_nb": {
+  "macro_f1": 0.957
+ },
+ "S4_shuffled_labels": {
+  "macro_f1_mean": 0.359,
+  "macro_f1_max": 0.575,
+  "seeds": 10
+ },
+ "S5_dedup_effect": {
+  "macro_f1_without_dedup": 0.958,
+  "macro_f1_with_dedup": 0.957,
+  "val_dups_of_train": 3
+ },
+ "S6_drop_one_field_delta": {
+  "cmdline": -0.144,
+  "message": -0.066,
+  "url": -0.025,
+  "vendor_severity": -0.025,
+  "payload_excerpt": -0.013,
+  "dst_ip": 0.0,
+  "method": 0.0,
+  "status": 0.0,
+  "user": 0.0,
+  "host": 0.014,
+  "source": 0.014,
+  "signature": 0.028,
+  "user_agent": 0.028,
+  "username": 0.028,
+  "src_ip": 0.043
+ },
+ "commit": "—",
+ "data": "stand/sec02/data/alerts.jsonl"
+}

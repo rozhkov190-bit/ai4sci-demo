@@ -1,0 +1,14 @@
+{
+  "ok_reforms": "verified",
+  "ok_arp": "verified",
+  "ok_walters": "verified",
+  "ok_react": "verified",
+  "ok_arxiv_doi": "verified",
+  "mm_year": "metadata_mismatch",
+  "mm_author": "metadata_mismatch",
+  "idmm_doi": "id_mismatch",
+  "idmm_arxiv": "id_mismatch",
+  "nf_fake_doi": "not_found",
+  "nf_no_id": "not_found",
+  "manual_gost": "manual"
+}

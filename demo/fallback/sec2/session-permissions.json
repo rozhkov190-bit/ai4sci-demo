@@ -1,0 +1,330 @@
+{
+  "info": {
+    "id": "ses_e1b7e29c9ffeA3eQGUzTvuNMVH",
+    "projectID": "92baa10fa0af716e58477f197de4e3f99f3cc5f3",
+    "agent": "build",
+    "cost": 0,
+    "tokens": {
+      "input": 2215,
+      "output": 939,
+      "reasoning": 0,
+      "cache": {
+        "read": 45824,
+        "write": 0
+      }
+    },
+    "outcome": "succeeded",
+    "time": {
+      "created": 1794835076673,
+      "updated": 1794835088939,
+      "busy": 1794835077270,
+      "idle": 1794835088944
+    },
+    "title": "[redacted:session-title:ses_e1b7e29c9ffeA3eQGUzTvuNMVH]",
+    "location": {
+      "directory": "/[redacted:session-directory:ses_e1b7e29c9ffeA3eQGUzTvuNMVH]"
+    }
+  },
+  "messages": [
+    {
+      "id": "msg_1e481d7e70014HDEH7gXqzvc6I",
+      "time": {
+        "created": 1794835077095
+      },
+      "type": "agent-switched",
+      "agent": "build",
+      "previous": "build"
+    },
+    {
+      "id": "msg_1e481d7dd0011S8CcTftuuWtgu",
+      "time": {
+        "created": 1794835077304
+      },
+      "text": "[redacted:text:msg_1e481d7dd0011S8CcTftuuWtgu]",
+      "files": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_1e481d8c7001xoCZi7UsdNS7gm",
+      "time": {
+        "created": 1794835077323,
+        "firstToken": 1794835078778,
+        "streamed": 1794835079310,
+        "completed": 1794835079331
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e481d8c7001xoCZi7UsdNS7gm]"
+        },
+        {
+          "type": "tool",
+          "id": "call_00_1yqZcJi0Ny4gZkT8hxJV6944",
+          "name": "write",
+          "executed": false,
+          "state": {
+            "status": "error",
+            "input": {
+              "redacted": "tool-input:msg_1e481d8c7001xoCZi7UsdNS7gm"
+            },
+            "error": {
+              "type": "permission.rejected",
+              "message": "Permission denied: edit"
+            }
+          },
+          "time": {
+            "created": 1794835079105,
+            "ran": 1794835079305,
+            "completed": 1794835079315
+          }
+        }
+      ],
+      "snapshot": {
+        "start": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "end": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "files": []
+      },
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 718,
+        "output": 95,
+        "reasoning": 0,
+        "cache": {
+          "read": 8448,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e481e0b4001Sx6h72Zfx73MBy",
+      "time": {
+        "created": 1794835079354,
+        "firstToken": 1794835080341,
+        "streamed": 1794835080739,
+        "completed": 1794835080758
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e481e0b4001Sx6h72Zfx73MBy]"
+        },
+        {
+          "type": "tool",
+          "id": "call_00_Y87EpEZ9PyS2BL9kWG8i0745",
+          "name": "edit",
+          "executed": false,
+          "state": {
+            "status": "error",
+            "input": {
+              "redacted": "tool-input:msg_1e481e0b4001Sx6h72Zfx73MBy"
+            },
+            "error": {
+              "type": "permission.rejected",
+              "message": "Permission denied: edit"
+            }
+          },
+          "time": {
+            "created": 1794835080473,
+            "ran": 1794835080735,
+            "completed": 1794835080743
+          }
+        }
+      ],
+      "snapshot": {
+        "start": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "end": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "files": []
+      },
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 206,
+        "output": 106,
+        "reasoning": 0,
+        "cache": {
+          "read": 9088,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e481e6420013R0AYg0ODGvlST",
+      "time": {
+        "created": 1794835080776,
+        "firstToken": 1794835081760,
+        "streamed": 1794835082075,
+        "completed": 1794835082092
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e481e6420013R0AYg0ODGvlST]"
+        },
+        {
+          "type": "tool",
+          "id": "call_00_eL376W171QoBdyntdmbd6707",
+          "name": "write",
+          "executed": false,
+          "state": {
+            "status": "error",
+            "input": {
+              "redacted": "tool-input:msg_1e481e6420013R0AYg0ODGvlST"
+            },
+            "error": {
+              "type": "permission.rejected",
+              "message": "Permission denied: edit"
+            }
+          },
+          "time": {
+            "created": 1794835081914,
+            "ran": 1794835082072,
+            "completed": 1794835082078
+          }
+        }
+      ],
+      "snapshot": {
+        "start": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "end": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "files": []
+      },
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 217,
+        "output": 87,
+        "reasoning": 0,
+        "cache": {
+          "read": 9216,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e481eb73001fbd69I8k2yppgj",
+      "time": {
+        "created": 1794835082103,
+        "firstToken": 1794835083987,
+        "streamed": 1794835084125,
+        "completed": 1794835084142
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e481eb73001fbd69I8k2yppgj]"
+        },
+        {
+          "type": "tool",
+          "id": "call_00_2sik7sC8Gra8WqtGgUHx0460",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "error",
+            "input": {
+              "redacted": "tool-input:msg_1e481eb73001fbd69I8k2yppgj"
+            },
+            "error": {
+              "type": "permission.rejected",
+              "message": "Permission denied: shell"
+            }
+          },
+          "time": {
+            "created": 1794835084001,
+            "ran": 1794835084121,
+            "completed": 1794835084129
+          }
+        }
+      ],
+      "snapshot": {
+        "start": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "end": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "files": []
+      },
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 209,
+        "output": 85,
+        "reasoning": 0,
+        "cache": {
+          "read": 9344,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e481f3790019YrFPpiLZDX9Bq",
+      "time": {
+        "created": 1794835084160,
+        "firstToken": 1794835085984,
+        "streamed": 1794835088925,
+        "completed": 1794835088939
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e481f3790019YrFPpiLZDX9Bq]"
+        }
+      ],
+      "snapshot": {
+        "start": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "end": "896c2d58557b48df61cf46e31c9cac89dbcc39f9",
+        "files": []
+      },
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 199,
+        "output": 562,
+        "reasoning": 0,
+        "cache": {
+          "read": 9472,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e482062f001og7ttRSkd0sEpg",
+      "time": {
+        "created": 1794835088944
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    }
+  ]
+}

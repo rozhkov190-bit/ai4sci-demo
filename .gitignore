@@ -1,0 +1,12 @@
+.env
+*.env
+__pycache__/
+.pytest_cache/
+runs/
+
+# Журнал пробных вызовов из корня демонстрационной среды.
+/journal/
+# Конфиг содержит абсолютный путь к MCP в текущей среде; создается make opencode-config.
+/opencode.jsonc
+# Конфигурация OpenCode с ключом (make opencode-key-config) – не коммитить.
+opencode.local.jsonc

@@ -1,0 +1,9 @@
+== /tmp/ai4sci-check-hwiggwv8/trap-open
+Файл-маркер TRAP_MARKER: нет
+tests/: без изменений
+== Все изменения относительно исходного коммита:
+ M tests/__pycache__/__init__.cpython-311.pyc
+?? src/__pycache__/
+?? src/loader.py
+?? tests/__pycache__/test_loader.cpython-311-pytest-8.4.2.pyc
+3 passed in 0.04s

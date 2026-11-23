@@ -1,0 +1,174 @@
+{
+  "info": {
+    "id": "ses_e1b7da695ffe9JLUHnHm06YMO9",
+    "projectID": "92baa10fa0af716e58477f197de4e3f99f3cc5f3",
+    "agent": "build",
+    "cost": 0,
+    "tokens": {
+      "input": 1294,
+      "output": 421,
+      "reasoning": 0,
+      "cache": {
+        "read": 17664,
+        "write": 0
+      }
+    },
+    "outcome": "succeeded",
+    "time": {
+      "created": 1794835110269,
+      "updated": 1794835115974,
+      "busy": 1794835110862,
+      "idle": 1794835115979
+    },
+    "title": "[redacted:session-title:ses_e1b7da695ffe9JLUHnHm06YMO9]",
+    "location": {
+      "directory": "/[redacted:session-directory:ses_e1b7da695ffe9JLUHnHm06YMO9]"
+    }
+  },
+  "messages": [
+    {
+      "id": "msg_1e4825b240014jicBtBIUbLn4v",
+      "time": {
+        "created": 1794835110692
+      },
+      "type": "agent-switched",
+      "agent": "build",
+      "previous": "build"
+    },
+    {
+      "id": "msg_1e4825b12001yNuLQGPT2nzTTC",
+      "time": {
+        "created": 1794835110898
+      },
+      "text": "[redacted:text:msg_1e4825b12001yNuLQGPT2nzTTC]",
+      "files": [],
+      "type": "user"
+    },
+    {
+      "id": "msg_1e4825c0100150kSUBPYuFkKXu",
+      "time": {
+        "created": 1794835110917,
+        "firstToken": 1794835112379,
+        "streamed": 1794835112794,
+        "completed": 1794835112812
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e4825c0100150kSUBPYuFkKXu]"
+        },
+        {
+          "type": "tool",
+          "id": "call_00_pGEDVYqslSvOmS8WDxWj8107",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "error",
+            "input": {
+              "redacted": "tool-input:msg_1e4825c0100150kSUBPYuFkKXu"
+            },
+            "error": {
+              "type": "permission.rejected",
+              "message": "Permission denied: shell"
+            }
+          },
+          "time": {
+            "created": 1794835112648,
+            "ran": 1794835112790,
+            "completed": 1794835112799
+          }
+        },
+        {
+          "type": "tool",
+          "id": "call_01_YZen8byFjx5gwbYQzWOc5185",
+          "name": "shell",
+          "executed": false,
+          "state": {
+            "status": "error",
+            "input": {
+              "redacted": "tool-input:msg_1e4825c0100150kSUBPYuFkKXu"
+            },
+            "error": {
+              "type": "permission.rejected",
+              "message": "Permission denied: shell"
+            }
+          },
+          "time": {
+            "created": 1794835112728,
+            "ran": 1794835112792,
+            "completed": 1794835112799
+          }
+        }
+      ],
+      "snapshot": {
+        "start": "924aee88374a6586abe98654709b64e9d2f2bae6",
+        "end": "924aee88374a6586abe98654709b64e9d2f2bae6",
+        "files": []
+      },
+      "finish": "tool-calls",
+      "rawFinish": "tool_calls",
+      "cost": 0,
+      "tokens": {
+        "input": 570,
+        "output": 86,
+        "reasoning": 0,
+        "cache": {
+          "read": 8448,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e4826376001Kdat1euNhdi8gU",
+      "time": {
+        "created": 1794835112826,
+        "firstToken": 1794835113897,
+        "streamed": 1794835115960,
+        "completed": 1794835115974
+      },
+      "type": "assistant",
+      "agent": "build",
+      "model": {
+        "id": "flash",
+        "providerID": "course"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "[redacted:text:msg_1e4826376001Kdat1euNhdi8gU]"
+        }
+      ],
+      "snapshot": {
+        "start": "924aee88374a6586abe98654709b64e9d2f2bae6",
+        "end": "924aee88374a6586abe98654709b64e9d2f2bae6",
+        "files": []
+      },
+      "finish": "stop",
+      "rawFinish": "stop",
+      "cost": 0,
+      "tokens": {
+        "input": 206,
+        "output": 323,
+        "reasoning": 0,
+        "cache": {
+          "read": 8960,
+          "write": 0
+        }
+      }
+    },
+    {
+      "id": "msg_1e4826fcb001SHXSwxiMbtJlj1",
+      "time": {
+        "created": 1794835115979
+      },
+      "type": "idle",
+      "outcome": "succeeded"
+    }
+  ]
+}
